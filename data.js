@@ -1,15 +1,16 @@
 var DUELS = {
-  updated: "29.12.2026 20:52",
+  updated: "29.12.2026 21:02",
   tops: {
     "all": [
-      ["classy","078d5e8ff7b1",1117,117,16,3,9,"35HP (No ALT)"],
+      ["classy","078d5e8ff7b1",1091,91,19,6,10,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",1009,9,3,5,2,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",976,-24,2,5,1,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",970,-30,1,4,1,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"]
     ],
     "month": [
-      ["classy","078d5e8ff7b1",1117,117,16,3,9,"35HP (No ALT)"],
-      ["Knife Noob","185c762eec91",983,-17,0,2,0,"35HP (No ALT)"],
+      ["classy","078d5e8ff7b1",1091,91,19,6,10,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",1009,9,3,5,2,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",976,-24,2,5,1,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",970,-30,1,4,1,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"]
@@ -32,10 +33,10 @@ var DUELS = {
       ["Qgodka","6373a2403a03",967,-33,0,3,0,"35HP (No ALT)"]
     ],
     "noalt": [
-      ["classy","078d5e8ff7b1",1053,53,7,2,3,"35HP (No ALT)"],
+      ["classy","078d5e8ff7b1",1037,37,10,5,4,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",1002,2,2,2,1,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",995,-5,3,5,2,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",989,-11,0,1,0,"35HP (No ALT)"],
-      ["Knife Noob","185c762eec91",979,-21,0,2,0,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",977,-23,0,2,0,"35HP (No ALT)"]
     ],
     "acer": [
