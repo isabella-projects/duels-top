@@ -1,23 +1,25 @@
 var DUELS = {
-  updated: "29.12.2026 22:08",
+  updated: "29.12.2026 22:31",
   tops: {
     "all": [
       ["classy","078d5e8ff7b1",1085,85,24,12,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1036,36,3,0,3,"35HP"],
+      ["Nechovek","46e1aa95f7c4",1031,31,3,0,3,"Deagle"],
       ["Knife Noob","185c762eec91",1014,14,10,11,3,"35HP (No ALT)"],
-      ["Lethality","1ec13e3f7cf1",976,-24,2,5,1,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",970,-30,1,4,1,"35HP (No ALT)"],
-      ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"]
+      ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"],
+      ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "month": [
       ["classy","078d5e8ff7b1",1085,85,24,12,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1036,36,3,0,3,"35HP"],
+      ["Nechovek","46e1aa95f7c4",1031,31,3,0,3,"Deagle"],
       ["Knife Noob","185c762eec91",1014,14,10,11,3,"35HP (No ALT)"],
       ["SuBiRa4a Na GlAvI","047f335511ea",988,-12,0,1,0,"35HP (No ALT)"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
-      ["Lethality","1ec13e3f7cf1",976,-24,2,5,1,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",970,-30,1,4,1,"35HP (No ALT)"],
-      ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"]
+      ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"],
+      ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "35hp": [
       ["slaBa","7756fc084788",1035,35,3,0,3,"35HP"],
@@ -37,7 +39,9 @@ var DUELS = {
     ],
     "weapon": [
       ["classy","078d5e8ff7b1",1044,44,5,1,4,"35HP (No ALT)"],
+      ["Nechovek","46e1aa95f7c4",1033,33,3,0,3,"Deagle"],
       ["mYs7ic","4c8680a1ed4e",989,-11,1,2,1,"35HP (No ALT)"],
+      ["Lethality","1ec13e3f7cf1",967,-33,0,3,0,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",967,-33,0,3,0,"35HP (No ALT)"]
     ],
     "noalt": [
