@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta charset="utf-8"><meta name="robots" content="noindex"><title>LCS Duel Top</title><style>
+body{background:#12151a;margin:0;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+.tb{background:#1b2027;padding:4px 6px;line-height:28px}
+a{padding:5px 11px;margin-right:2px;background:#262d36;color:#cfd6de;text-decoration:none;white-space:nowrap}
+a:hover{background:#36404c;color:#fff}
+a.on{background:#ffb000;color:#14171c;font-weight:bold}
+table{width:100%;border-collapse:collapse;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+td,th{height:20px;padding:0 2px;text-align:center;white-space:nowrap;border-bottom:1px solid #1f252d}
+th{font-size:11px;color:#66707c}
+.n{text-align:left;color:#fff}
+b{color:#ffc83d}
+.t td{background:#1d1f1c}
+.t td.r{color:#ffc83d;font-weight:bold}
+td.up{color:#6fce62}
+td.dn{color:#d9695f}
+td.f{color:#7fa7d0}
+.g{display:inline-block;width:60px;height:7px;background:#3a2222;margin-right:6px;text-align:left;font-size:1px;line-height:7px}
+.g span{display:block;height:7px;background:#3f9a45}
+.me td{background:#17301b;color:#9be68f}
+.x{padding:6px;font-size:11px;color:#66707c}
+</style></head>
+<body><div id="page"><div class="x">Loading the duel top...</div></div>
+<script>document.write('<script src="data.js?' + Math.floor(new Date().getTime() / 300000) + '"><\/script>');</script>
+<script>
+var MAIN = [['all', 'Overall'], ['month', 'This month'], ['35hp', '35HP'], ['1hp', '1HP'], ['sumo', 'Sumo'], ['weapon', 'Weapon'], ['more', 'More modes']];
+var MORE = [['noalt', '35HP (No ALT)'], ['acer', 'Acer'], ['rslash', 'Rush Slash'], ['rstab', 'Rush Stab'], ['100hp', '100HP'], ['hs', 'Headshot'], ['slash', 'Slash Only'], ['stab', 'Stab Only']];
+var SHOWN = 10;
+var code = (/[?&]p=([A-Za-z0-9_-]+)/.exec(location.search) || [])[1] || '';
+
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function has(list, id) { for (var i = 0; i < list.length; i++) if (list[i][0] === id) return true; return false; }
+function tabs(list, on) {
+  var s = '<div class="tb">';
+  for (var i = 0; i < list.length; i++) s += '<a href="#' + list[i][0] + '" onclick="show(\'' + list[i][0] + '\');return false"' + (list[i][0] === on ? ' class="on"' : '') + '>' + esc(list[i][1]) + '</a> ';
+  return s + '</div>';
+}
+function row(place, p, cls, name) {
+  var rating = +p[2], change = +p[3], won = +p[4], lost = +p[5], pct = won + lost ? Math.floor(100 * won / (won + lost)) : 0;
+  return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><td class="r">' + place + '</td><td class="n">' + esc(name || p[0]) + '</td><td><b>' + rating + '</b></td><td class="' + (change < 0 ? 'dn' : 'up') + '">' + (change > 0 ? '+' : '') + change
+    + '</td><td>' + won + '</td><td>' + lost + '</td><td><span class="g"><span style="width:' + pct + '%"></span></span>' + pct + '%</td><td>' + (+p[6]) + '</td><td class="f">' + esc(p[7]) + '</td></tr>';
+}
+function show(id) {
+  if (!has(MAIN, id) && !has(MORE, id)) id = 'all';
+  var more = id === 'more' || has(MORE, id), s = tabs(MAIN, more ? 'more' : id) + (more ? tabs(MORE, id) : ''), i, list, you = '';
+  if (typeof DUELS === 'undefined') s += '<div class="x">The top could not be loaded. Try again in a minute.</div>';
+  else if (id === 'more') s += '<div class="x">Choose a mode.</div>';
+  else {
+    list = DUELS.tops[id] || [];
+    if (!list.length) s += '<div class="x">No duels here yet.</div>';
+    else {
+      s += '<table cellspacing="0"><tr><th>#</th><th class="n">PLAYER</th><th>RATING</th><th>7 DAYS</th><th>WON</th><th>LOST</th><th>WIN RATE</th><th>STREAK</th><th>FAVOURITE</th></tr>';
+      for (i = 0; i < list.length; i++) {
+        var me = code && list[i][1] === code;
+        if (i < SHOWN) s += row(i + 1, list[i], me ? 'me' : i < 3 ? 't' : '');
+        else if (me) you = row(i + 1, list[i], 'me', 'You');
+      }
+      s += you + '</table>';
+    }
+    s += '<div class="x">TEST PAGE, invented players. Updated: ' + esc(DUELS.updated) + '</div>';
+  }
+  document.getElementById('page').innerHTML = s;
+}
+show(location.hash.replace('#', '') || 'all');
+</script>
+<noscript><div class="x">This page needs JavaScript.</div></noscript>
+</body></html>
