@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta charset="utf-8"><meta name="robots" content="noindex"><title>LCS Duel Top</title><style>body{background:#12151a;margin:0;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+.tb{background:#1b2027;padding:4px 6px;line-height:28px}
+a{padding:5px 11px;margin-right:2px;background:#262d36;color:#cfd6de;text-decoration:none;white-space:nowrap}
+a:hover{background:#36404c;color:#fff}
+a.on{background:#ffb000;color:#14171c;font-weight:bold}
+table{width:100%;border-collapse:collapse;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+td,th{height:20px;padding:0 2px;text-align:center;white-space:nowrap;border-bottom:1px solid #1f252d}
+th{font-size:11px;color:#66707c}
+.n{text-align:left;color:#fff}
+b{color:#ffc83d}
+.t td{background:#1d1f1c}
+.t td.r{color:#ffc83d;font-weight:bold}
+td.up{color:#6fce62}
+td.dn{color:#d9695f}
+td.f{color:#7fa7d0}
+.g{display:inline-block;width:60px;height:7px;background:#3a2222;margin-right:6px;text-align:left;font-size:1px;line-height:7px}
+.g span{display:block;height:7px;background:#3f9a45}
+.me td{background:#17301b;color:#9be68f}
+.x{padding:6px;font-size:11px;color:#66707c}</style></head>
+<body><div class="tb"><a href="index.html">Overall</a> <a href="month.html">This month</a> <a href="35hp.html">35HP</a> <a href="1hp.html">1HP</a> <a href="sumo.html">Sumo</a> <a href="weapon.html">Weapon</a> <a href="more.html" class="on">More modes</a></div><div class="tb"><a href="noalt.html">35HP (No ALT)</a> <a href="acer.html">Acer</a> <a href="rslash.html">Rush Slash</a> <a href="rstab.html">Rush Stab</a> <a href="100hp.html">100HP</a> <a href="hs.html">Headshot</a> <a href="slash.html">Slash Only</a> <a href="stab.html">Stab Only</a></div><div class="x">Choose a mode.</div>
+<div class="x">TEST PAGE, invented players. Updated: test data</div>
+<script src="data.js"></script>
+<script>
+(function () {
+  var code = (/[?&]p=([A-Za-z0-9_-]+)/.exec(location.search) || [])[1], a = document.getElementsByTagName('a'), i, k, p, c, tr, pct;
+  if (!code) return;
+  for (i = 0; i < a.length; i++) a[i].href = a[i].getAttribute('href') + '?p=' + code;
+  var table = document.getElementById('top'), list = typeof DUELS === 'undefined' ? [] : DUELS.tops['more'] || [];
+  if (!table) return;
+  for (i = 0; i < list.length && list[i][1] !== code; i++) {}
+  if (i === list.length) return;
+  if (i < 10) { table.rows[i + 1].className = 'me'; return; }
+  p = list[i];
+  pct = p[4] + p[5] ? Math.floor(100 * p[4] / (p[4] + p[5])) : 0;
+  tr = table.rows[10].cloneNode(true);
+  tr.className = 'me';
+  c = tr.getElementsByTagName('td');
+  k = [i + 1, 'You', '<b>' + p[2] + '</b>', (p[3] > 0 ? '+' : '') + p[3], p[4], p[5], '<span class="g"><span style="width:' + pct + '%"></span></span>' + pct + '%', p[6], p[7]];
+  for (i = 0; i < k.length; i++) c[i].innerHTML = k[i];
+  table.rows[0].parentNode.appendChild(tr);
+})();
+</script>
+</body></html>

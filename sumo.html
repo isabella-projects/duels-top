@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta charset="utf-8"><meta name="robots" content="noindex"><title>LCS Duel Top</title><style>body{background:#12151a;margin:0;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+.tb{background:#1b2027;padding:4px 6px;line-height:28px}
+a{padding:5px 11px;margin-right:2px;background:#262d36;color:#cfd6de;text-decoration:none;white-space:nowrap}
+a:hover{background:#36404c;color:#fff}
+a.on{background:#ffb000;color:#14171c;font-weight:bold}
+table{width:100%;border-collapse:collapse;font:13px Tahoma,Verdana,sans-serif;color:#9aa4b0}
+td,th{height:20px;padding:0 2px;text-align:center;white-space:nowrap;border-bottom:1px solid #1f252d}
+th{font-size:11px;color:#66707c}
+.n{text-align:left;color:#fff}
+b{color:#ffc83d}
+.t td{background:#1d1f1c}
+.t td.r{color:#ffc83d;font-weight:bold}
+td.up{color:#6fce62}
+td.dn{color:#d9695f}
+td.f{color:#7fa7d0}
+.g{display:inline-block;width:60px;height:7px;background:#3a2222;margin-right:6px;text-align:left;font-size:1px;line-height:7px}
+.g span{display:block;height:7px;background:#3f9a45}
+.me td{background:#17301b;color:#9be68f}
+.x{padding:6px;font-size:11px;color:#66707c}</style></head>
+<body><div class="tb"><a href="index.html">Overall</a> <a href="month.html">This month</a> <a href="35hp.html">35HP</a> <a href="1hp.html">1HP</a> <a href="sumo.html" class="on">Sumo</a> <a href="weapon.html">Weapon</a> <a href="more.html">More modes</a></div><table id="top" cellspacing="0"><tr><th>#</th><th class="n">PLAYER</th><th>RATING</th><th>7 DAYS</th><th>WON</th><th>LOST</th><th>WIN RATE</th><th>STREAK</th><th>FAVOURITE</th></tr>
+<tr class="t"><td class="r">1</td><td class="n">Иван Грозни</td><td><b>1284</b></td><td class="up">+31</td><td>141</td><td>48</td><td><span class="g"><span style="width:74%"></span></span>74%</td><td>22</td><td class="f">35HP</td></tr>
+<tr class="t"><td class="r">2</td><td class="n">&lt;LCS&gt; frosty</td><td><b>1251</b></td><td class="dn">-8</td><td>96</td><td>41</td><td><span class="g"><span style="width:70%"></span></span>70%</td><td>17</td><td class="f">Sumo</td></tr>
+<tr class="t"><td class="r">3</td><td class="n">kReMiKoV*</td><td><b>1237</b></td><td class="up">+12</td><td>212</td><td>130</td><td><span class="g"><span style="width:61%"></span></span>61%</td><td>14</td><td class="f">35HP</td></tr>
+<tr><td class="r">4</td><td class="n">DJ Banana</td><td><b>1198</b></td><td class="up">+44</td><td>58</td><td>31</td><td><span class="g"><span style="width:65%"></span></span>65%</td><td>11</td><td class="f">AWP</td></tr>
+<tr><td class="r">5</td><td class="n">the_quiet_one_from_Varna</td><td><b>1176</b></td><td class="dn">-15</td><td>83</td><td>66</td><td><span class="g"><span style="width:55%"></span></span>55%</td><td>9</td><td class="f">1HP</td></tr>
+<tr><td class="r">6</td><td class="n">zuki &amp; co</td><td><b>1149</b></td><td class="up">+6</td><td>40</td><td>29</td><td><span class="g"><span style="width:57%"></span></span>57%</td><td>8</td><td class="f">Deagle</td></tr>
+<tr><td class="r">7</td><td class="n">m1nt</td><td><b>1131</b></td><td class="dn">-22</td><td>67</td><td>60</td><td><span class="g"><span style="width:52%"></span></span>52%</td><td>12</td><td class="f">Acer</td></tr>
+<tr><td class="r">8</td><td class="n">pesho.exe</td><td><b>1118</b></td><td class="up">+18</td><td>25</td><td>19</td><td><span class="g"><span style="width:56%"></span></span>56%</td><td>6</td><td class="f">Rush Slash</td></tr>
+<tr><td class="r">9</td><td class="n">Shadowblade</td><td><b>1094</b></td><td class="up">+3</td><td>119</td><td>121</td><td><span class="g"><span style="width:49%"></span></span>49%</td><td>10</td><td class="f">35HP</td></tr>
+<tr><td class="r">10</td><td class="n">n3xus</td><td><b>1077</b></td><td class="dn">-9</td><td>33</td><td>34</td><td><span class="g"><span style="width:49%"></span></span>49%</td><td>5</td><td class="f">Rush Stab</td></tr></table>
+<div class="x">TEST PAGE, invented players. Updated: test data</div>
+<script src="data.js"></script>
+<script>
+(function () {
+  var code = (/[?&]p=([A-Za-z0-9_-]+)/.exec(location.search) || [])[1], a = document.getElementsByTagName('a'), i, k, p, c, tr, pct;
+  if (!code) return;
+  for (i = 0; i < a.length; i++) a[i].href = a[i].getAttribute('href') + '?p=' + code;
+  var table = document.getElementById('top'), list = typeof DUELS === 'undefined' ? [] : DUELS.tops['sumo'] || [];
+  if (!table) return;
+  for (i = 0; i < list.length && list[i][1] !== code; i++) {}
+  if (i === list.length) return;
+  if (i < 10) { table.rows[i + 1].className = 'me'; return; }
+  p = list[i];
+  pct = p[4] + p[5] ? Math.floor(100 * p[4] / (p[4] + p[5])) : 0;
+  tr = table.rows[10].cloneNode(true);
+  tr.className = 'me';
+  c = tr.getElementsByTagName('td');
+  k = [i + 1, 'You', '<b>' + p[2] + '</b>', (p[3] > 0 ? '+' : '') + p[3], p[4], p[5], '<span class="g"><span style="width:' + pct + '%"></span></span>' + pct + '%', p[6], p[7]];
+  for (i = 0; i < k.length; i++) c[i].innerHTML = k[i];
+  table.rows[0].parentNode.appendChild(tr);
+})();
+</script>
+</body></html>
