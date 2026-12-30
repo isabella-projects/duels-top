@@ -1,5 +1,5 @@
 var DUELS = {
-  updated: "31.12.2026 01:09",
+  updated: "31.12.2026 01:19",
   tops: {
     "all": [
       ["as sam kralia","078d5e8ff7b1",1116,116,59,35,10,"35HP (No ALT)"],
@@ -22,8 +22,10 @@ var DUELS = {
       ["Ku4e6ko teglo","047f335511ea",1032,32,16,12,4,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",1016,16,39,40,5,"35HP (No ALT)"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
+      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"Sumo"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
+      ["naabz","29268c40d1ee",988,-12,0,1,0,"Sumo"],
       ["Red Bull","7e08fe68d38a",983,-17,0,2,0,"35HP"],
       ["Vesinka","0f465a328e5d",978,-22,1,5,1,"Sumo"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
@@ -55,7 +57,9 @@ var DUELS = {
     "sumo": [
       ["as sam kralia","078d5e8ff7b1",1039,39,6,2,3,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",1013,13,1,0,1,"35HP (No ALT)"],
+      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"Sumo"],
       ["Lethality","1ec13e3f7cf1",988,-12,0,1,0,"35HP (No ALT)"],
+      ["naabz","29268c40d1ee",988,-12,0,1,0,"Sumo"],
       ["Qgodka","6373a2403a03",988,-12,0,1,0,"35HP (No ALT)"],
       ["Vesinka","0f465a328e5d",972,-28,1,4,1,"Sumo"]
     ],
