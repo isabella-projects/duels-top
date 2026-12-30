@@ -1,12 +1,12 @@
 var DUELS = {
-  updated: "30.12.2026 21:18",
+  updated: "30.12.2026 21:28",
   tops: {
     "all": [
       ["classy","078d5e8ff7b1",1144,144,45,18,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1071,71,8,2,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
-      ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,7,7,3,"35HP"],
-      ["Knife Noob","185c762eec91",991,-9,18,22,3,"35HP (No ALT)"],
+      ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,12,11,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",991,-9,22,27,3,"35HP (No ALT)"],
       ["`-_-VW-_-","14236fbde996",957,-43,4,15,2,"35HP"],
       ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",947,-53,1,6,1,"35HP"],
@@ -16,9 +16,9 @@ var DUELS = {
       ["classy","078d5e8ff7b1",1144,144,45,18,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1071,71,8,2,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
-      ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,7,7,3,"35HP"],
+      ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,12,11,3,"35HP (No ALT)"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
-      ["Knife Noob","185c762eec91",991,-9,18,22,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",991,-9,22,27,3,"35HP (No ALT)"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Vesinka","0f465a328e5d",984,-16,0,2,0,"Stab Only"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
@@ -31,7 +31,7 @@ var DUELS = {
       ["classy","078d5e8ff7b1",1080,80,14,4,6,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1064,64,8,2,4,"35HP"],
       ["hoppa lopa","5d7ed4c3b2fe",1011,11,1,0,1,"35HP"],
-      ["SuBiRa4a Na GlAvI","047f335511ea",1003,3,4,3,3,"35HP"],
+      ["SuBiRa4a Na GlAvI","047f335511ea",1003,3,4,3,3,"35HP (No ALT)"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Nechovek","46e1aa95f7c4",989,-11,0,1,0,"35HP"],
       ["Knife Noob","185c762eec91",985,-15,3,5,2,"35HP (No ALT)"],
@@ -61,9 +61,9 @@ var DUELS = {
     "noalt": [
       ["classy","078d5e8ff7b1",1048,48,15,7,5,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",1002,2,2,2,1,"35HP (No ALT)"],
-      ["SuBiRa4a Na GlAvI","047f335511ea",1000,0,3,4,2,"35HP"],
+      ["SuBiRa4a Na GlAvI","047f335511ea",1000,0,8,8,3,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",989,-11,0,1,0,"35HP (No ALT)"],
-      ["Knife Noob","185c762eec91",984,-16,9,13,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",984,-16,13,18,3,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",977,-23,0,2,0,"35HP"]
     ],
     "acer": [
