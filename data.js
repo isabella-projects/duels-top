@@ -1,10 +1,10 @@
 var DUELS = {
-  updated: "30.12.2026 23:14",
+  updated: "30.12.2026 23:24",
   tops: {
     "all": [
-      ["as sam kralia","078d5e8ff7b1",1127,127,52,24,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1127,127,52,25,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1081,81,9,2,4,"35HP"],
-      ["Knife Noob","185c762eec91",1020,20,29,35,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",1020,20,30,35,3,"35HP (No ALT)"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,13,11,3,"35HP (No ALT)"],
@@ -15,9 +15,9 @@ var DUELS = {
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "month": [
-      ["as sam kralia","078d5e8ff7b1",1127,127,52,24,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1127,127,52,25,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1081,81,9,2,4,"35HP"],
-      ["Knife Noob","185c762eec91",1020,20,29,35,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",1020,20,30,35,3,"35HP (No ALT)"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,13,11,3,"35HP (No ALT)"],
@@ -32,12 +32,12 @@ var DUELS = {
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "35hp": [
-      ["as sam kralia","078d5e8ff7b1",1080,80,14,4,6,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1080,80,14,5,6,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1074,74,9,2,4,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["hoppa lopa","5d7ed4c3b2fe",1011,11,1,0,1,"35HP"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1003,3,4,3,3,"35HP (No ALT)"],
-      ["Knife Noob","185c762eec91",998,-2,4,5,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",998,-2,5,5,4,"35HP (No ALT)"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Nechovek","46e1aa95f7c4",989,-11,0,1,0,"35HP"],
       ["Lethality","1ec13e3f7cf1",977,-23,0,2,0,"35HP (No ALT)"],
