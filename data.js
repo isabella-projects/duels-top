@@ -1,13 +1,13 @@
 var DUELS = {
-  updated: "30.12.2026 22:54",
+  updated: "30.12.2026 23:04",
   tops: {
     "all": [
-      ["as sam kralia","078d5e8ff7b1",1151,151,46,18,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1118,118,50,22,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1081,81,9,2,4,"35HP"],
+      ["Knife Noob","185c762eec91",1029,29,27,33,3,"35HP (No ALT)"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,13,11,3,"35HP (No ALT)"],
-      ["Knife Noob","185c762eec91",996,-4,23,29,3,"35HP (No ALT)"],
       ["Bavaradjiq","7054070edfe8",965,-35,0,3,0,"35HP"],
       ["`-_-VW-_-","14236fbde996",957,-43,4,15,2,"35HP"],
       ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"],
@@ -15,13 +15,13 @@ var DUELS = {
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "month": [
-      ["as sam kralia","078d5e8ff7b1",1151,151,46,18,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1118,118,50,22,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1081,81,9,2,4,"35HP"],
+      ["Knife Noob","185c762eec91",1029,29,27,33,3,"35HP (No ALT)"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1011,11,13,11,3,"35HP (No ALT)"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
-      ["Knife Noob","185c762eec91",996,-4,23,29,3,"35HP (No ALT)"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Vesinka","0f465a328e5d",984,-16,0,2,0,"Stab Only"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
@@ -65,12 +65,12 @@ var DUELS = {
       ["Qgodka","6373a2403a03",967,-33,0,3,0,"35HP (No ALT)"]
     ],
     "noalt": [
-      ["as sam kralia","078d5e8ff7b1",1058,58,16,7,5,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1037,37,20,11,5,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",1002,2,2,2,1,"35HP (No ALT)"],
       ["SuBiRa4a Na GlAvI","047f335511ea",1000,0,9,8,3,"35HP (No ALT)"],
+      ["Knife Noob","185c762eec91",995,-5,17,24,3,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",989,-11,0,1,0,"35HP (No ALT)"],
-      ["mYs7ic","4c8680a1ed4e",977,-23,0,2,0,"35HP"],
-      ["Knife Noob","185c762eec91",974,-26,13,20,3,"35HP (No ALT)"]
+      ["mYs7ic","4c8680a1ed4e",977,-23,0,2,0,"35HP"]
     ],
     "acer": [
       ["Knife Noob","185c762eec91",1000,0,5,4,3,"35HP (No ALT)"],
