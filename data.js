@@ -1,8 +1,8 @@
 var DUELS = {
-  updated: "30.12.2026 03:45",
+  updated: "30.12.2026 03:55",
   tops: {
     "all": [
-      ["classy","078d5e8ff7b1",1128,128,37,16,10,"35HP (No ALT)"],
+      ["classy","078d5e8ff7b1",1136,136,38,16,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1061,61,7,2,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Knife Noob","185c762eec91",1014,14,12,15,3,"35HP (No ALT)"],
@@ -12,13 +12,13 @@ var DUELS = {
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"]
     ],
     "month": [
-      ["classy","078d5e8ff7b1",1128,128,37,16,10,"35HP (No ALT)"],
+      ["classy","078d5e8ff7b1",1136,136,38,16,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1061,61,7,2,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1019,19,3,1,3,"35HP"],
       ["Knife Noob","185c762eec91",1014,14,12,15,3,"35HP (No ALT)"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
-      ["Vesinka","0f465a328e5d",992,-8,0,1,0,"Sumo"],
       ["SuBiRa4a Na GlAvI","047f335511ea",988,-12,0,1,0,"35HP (No ALT)"],
+      ["Vesinka","0f465a328e5d",984,-16,0,2,0,"Stab Only"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
       ["-_-VW-_-","14236fbde996",965,-35,2,8,2,"35HP"],
       ["Qgodka","6373a2403a03",954,-46,0,5,0,"35HP (No ALT)"],
@@ -42,7 +42,7 @@ var DUELS = {
     "sumo": [
       ["classy","078d5e8ff7b1",1023,23,3,1,2,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",1013,13,1,0,1,"35HP (No ALT)"],
-      ["Vesinka","0f465a328e5d",988,-12,0,1,0,"Sumo"],
+      ["Vesinka","0f465a328e5d",988,-12,0,1,0,"Stab Only"],
       ["Lethality","1ec13e3f7cf1",988,-12,0,1,0,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",988,-12,0,1,0,"35HP (No ALT)"]
     ],
@@ -82,7 +82,8 @@ var DUELS = {
 
     ],
     "stab": [
-
+      ["classy","078d5e8ff7b1",1012,12,1,0,1,"35HP (No ALT)"],
+      ["Vesinka","0f465a328e5d",988,-12,0,1,0,"Stab Only"]
     ]
   }
 };
