@@ -1,5 +1,5 @@
 var DUELS = {
-  updated: "31.12.2026 03:05",
+  updated: "31.12.2026 03:49",
   tops: {
     "all": [
       ["as sam kralia","078d5e8ff7b1",1166,166,69,36,10,"35HP (No ALT)"],
@@ -9,8 +9,8 @@ var DUELS = {
       ["7","59b2529c31a1",1028,28,5,4,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["Knife Noob","185c762eec91",1004,4,40,43,5,"35HP (No ALT)"],
-      ["lightning","5a6fd6fd13de",994,-6,2,3,2,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",991,-9,1,2,1,"1HP"],
+      ["lightning","5a6fd6fd13de",982,-18,2,4,2,"35HP (No ALT)"],
       ["Vesinka","0f465a328e5d",978,-22,1,5,1,"Sumo"],
       ["mYs7ic","4c8680a1ed4e",973,-27,3,6,2,"35HP"],
       ["Bavaradjiq","7054070edfe8",965,-35,0,3,0,"35HP"],
@@ -25,12 +25,13 @@ var DUELS = {
       ["Ku4e6ko teglo","047f335511ea",1032,32,16,12,4,"35HP (No ALT)"],
       ["7","59b2529c31a1",1028,28,5,4,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
+      ["exolent","28c72a622a75",1012,12,1,0,1,"Sumo"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
       ["Knife Noob","185c762eec91",1004,4,40,43,5,"35HP (No ALT)"],
-      ["lightning","5a6fd6fd13de",994,-6,2,3,2,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",991,-9,1,2,1,"1HP"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Red Bull","7e08fe68d38a",983,-17,0,2,0,"35HP"],
+      ["lightning","5a6fd6fd13de",982,-18,2,4,2,"35HP (No ALT)"],
       ["Vesinka","0f465a328e5d",978,-22,1,5,1,"Sumo"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
       ["mYs7ic","4c8680a1ed4e",973,-27,3,6,2,"35HP"],
@@ -66,7 +67,8 @@ var DUELS = {
     "sumo": [
       ["as sam kralia","078d5e8ff7b1",1039,39,6,2,3,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",1013,13,1,0,1,"35HP (No ALT)"],
-      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"35HP (No ALT)"],
+      ["exolent","28c72a622a75",1012,12,1,0,1,"Sumo"],
+      ["lightning","5a6fd6fd13de",1000,0,1,1,1,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",988,-12,0,1,0,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",988,-12,0,1,0,"1HP"],
       ["Qgodka","6373a2403a03",988,-12,0,1,0,"35HP"],
