@@ -1,33 +1,33 @@
 var DUELS = {
-  updated: "31.12.2026 02:12",
+  updated: "31.12.2026 03:05",
   tops: {
     "all": [
-      ["as sam kralia","078d5e8ff7b1",1129,129,63,36,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1166,166,69,36,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1042,42,11,7,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1034,34,11,7,3,"35HP"],
       ["Ku4e6ko teglo","047f335511ea",1032,32,16,12,4,"35HP (No ALT)"],
       ["7","59b2529c31a1",1028,28,5,4,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
-      ["lightning","5a6fd6fd13de",1009,9,2,1,2,"1HP"],
       ["Knife Noob","185c762eec91",1004,4,40,43,5,"35HP (No ALT)"],
+      ["lightning","5a6fd6fd13de",994,-6,2,3,2,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",991,-9,1,2,1,"1HP"],
       ["Vesinka","0f465a328e5d",978,-22,1,5,1,"Sumo"],
       ["mYs7ic","4c8680a1ed4e",973,-27,3,6,2,"35HP"],
       ["Bavaradjiq","7054070edfe8",965,-35,0,3,0,"35HP"],
-      ["-_-VW-_-","14236fbde996",954,-46,5,17,2,"35HP"],
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"],
-      ["Qgodka","6373a2403a03",943,-57,0,6,0,"35HP"]
+      ["Qgodka","6373a2403a03",943,-57,0,6,0,"35HP"],
+      ["-_-VW-_-","14236fbde996",932,-68,5,21,2,"35HP"]
     ],
     "month": [
-      ["as sam kralia","078d5e8ff7b1",1129,129,63,36,10,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1166,166,69,36,10,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1042,42,11,7,4,"35HP"],
       ["Nechovek","46e1aa95f7c4",1034,34,11,7,3,"35HP"],
       ["Ku4e6ko teglo","047f335511ea",1032,32,16,12,4,"35HP (No ALT)"],
       ["7","59b2529c31a1",1028,28,5,4,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["hoppa lopa","5d7ed4c3b2fe",1010,10,1,0,1,"35HP"],
-      ["lightning","5a6fd6fd13de",1009,9,2,1,2,"1HP"],
       ["Knife Noob","185c762eec91",1004,4,40,43,5,"35HP (No ALT)"],
+      ["lightning","5a6fd6fd13de",994,-6,2,3,2,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",991,-9,1,2,1,"1HP"],
       ["Player","2216c29afec6",990,-10,0,1,0,"35HP"],
       ["Red Bull","7e08fe68d38a",983,-17,0,2,0,"35HP"],
@@ -35,17 +35,17 @@ var DUELS = {
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
       ["mYs7ic","4c8680a1ed4e",973,-27,3,6,2,"35HP"],
       ["Bavaradjiq","7054070edfe8",965,-35,0,3,0,"35HP"],
-      ["-_-VW-_-","14236fbde996",954,-46,5,17,2,"35HP"],
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"],
-      ["Qgodka","6373a2403a03",943,-57,0,6,0,"35HP"]
+      ["Qgodka","6373a2403a03",943,-57,0,6,0,"35HP"],
+      ["-_-VW-_-","14236fbde996",932,-68,5,21,2,"35HP"]
     ],
     "35hp": [
-      ["as sam kralia","078d5e8ff7b1",1062,62,18,9,6,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1070,70,19,9,6,"35HP (No ALT)"],
       ["Ku4e6ko teglo","047f335511ea",1036,36,7,3,3,"35HP (No ALT)"],
       ["slaBa","7756fc084788",1028,28,11,7,4,"35HP"],
       ["7","59b2529c31a1",1027,27,4,2,3,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
-      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"1HP"],
+      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"35HP (No ALT)"],
       ["Nechovek","46e1aa95f7c4",1011,11,6,6,2,"35HP"],
       ["hoppa lopa","5d7ed4c3b2fe",1011,11,1,0,1,"35HP"],
       ["mYs7ic","4c8680a1ed4e",1000,0,2,2,2,"35HP"],
@@ -57,16 +57,16 @@ var DUELS = {
       ["Lethality","1ec13e3f7cf1",977,-23,0,2,0,"35HP (No ALT)"],
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
       ["Bavaradjiq","7054070edfe8",964,-36,0,3,0,"35HP"],
-      ["-_-VW-_-","14236fbde996",944,-56,5,14,2,"35HP"]
+      ["-_-VW-_-","14236fbde996",936,-64,5,15,2,"35HP"]
     ],
     "1hp": [
       ["naabz","29268c40d1ee",1012,12,1,0,1,"1HP"],
-      ["lightning","5a6fd6fd13de",988,-12,0,1,0,"1HP"]
+      ["lightning","5a6fd6fd13de",988,-12,0,1,0,"35HP (No ALT)"]
     ],
     "sumo": [
       ["as sam kralia","078d5e8ff7b1",1039,39,6,2,3,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",1013,13,1,0,1,"35HP (No ALT)"],
-      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"1HP"],
+      ["lightning","5a6fd6fd13de",1012,12,1,0,1,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",988,-12,0,1,0,"35HP (No ALT)"],
       ["naabz","29268c40d1ee",988,-12,0,1,0,"1HP"],
       ["Qgodka","6373a2403a03",988,-12,0,1,0,"35HP"],
@@ -83,11 +83,13 @@ var DUELS = {
       ["Qgodka","6373a2403a03",967,-33,0,3,0,"35HP"]
     ],
     "noalt": [
-      ["as sam kralia","078d5e8ff7b1",1048,48,23,19,5,"35HP (No ALT)"],
+      ["as sam kralia","078d5e8ff7b1",1078,78,26,19,5,"35HP (No ALT)"],
       ["Lethality","1ec13e3f7cf1",1002,2,2,2,1,"35HP (No ALT)"],
       ["Knife Noob","185c762eec91",997,-3,26,27,6,"35HP (No ALT)"],
+      ["-_-VW-_-","14236fbde996",990,-10,0,1,0,"35HP"],
       ["Qgodka","6373a2403a03",989,-11,0,1,0,"35HP"],
       ["Ku4e6ko teglo","047f335511ea",987,-13,9,9,3,"35HP (No ALT)"],
+      ["lightning","5a6fd6fd13de",980,-20,0,2,0,"35HP (No ALT)"],
       ["mYs7ic","4c8680a1ed4e",977,-23,0,2,0,"35HP"]
     ],
     "acer": [
@@ -95,10 +97,12 @@ var DUELS = {
       ["as sam kralia","078d5e8ff7b1",1000,0,4,5,1,"35HP (No ALT)"]
     ],
     "rslash": [
-
+      ["as sam kralia","078d5e8ff7b1",1012,12,1,0,1,"35HP (No ALT)"],
+      ["-_-VW-_-","14236fbde996",988,-12,0,1,0,"35HP"]
     ],
     "rstab": [
-
+      ["as sam kralia","078d5e8ff7b1",1012,12,1,0,1,"35HP (No ALT)"],
+      ["-_-VW-_-","14236fbde996",988,-12,0,1,0,"35HP"]
     ],
     "100hp": [
 
