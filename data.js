@@ -1,5 +1,5 @@
 var DUELS = {
-  updated: "01.01.2027 21:52",
+  updated: "01.01.2027 22:02",
   tops: {
     "all": [
       ["as sam kralia","078d5e8ff7b1",1171,171,86,45,11,"35HP (No ALT)"],
@@ -18,14 +18,14 @@ var DUELS = {
       ["Bavaradjiq","7054070edfe8",965,-35,0,3,0,"35HP"],
       ["Lethality","1ec13e3f7cf1",945,-55,2,8,1,"35HP (No ALT)"],
       ["Qgodka","6373a2403a03",943,-57,0,6,0,"35HP"],
-      ["lightning","5a6fd6fd13de",931,-69,2,10,2,"35HP"],
-      ["HeBeHa","3211dc1c5320",931,-69,1,11,1,"35HP"]
+      ["HeBeHa","3211dc1c5320",931,-69,1,11,1,"35HP"],
+      ["lightning","5a6fd6fd13de",922,-78,2,11,2,"35HP"]
     ],
     "month": [
-      ["zamesu zaebisto","3432843fa01c",1012,12,1,0,1,"35HP"],
+      ["zamesu zaebisto","3432843fa01c",1023,23,2,0,2,"35HP"],
       ["slaBa","7756fc084788",1012,12,1,0,1,"35HP"],
-      ["lightning","5a6fd6fd13de",988,-12,0,1,0,"35HP"],
-      ["God Himself","769c674c8303",988,-12,0,1,0,"35HP"]
+      ["God Himself","769c674c8303",988,-12,0,1,0,"35HP"],
+      ["lightning","5a6fd6fd13de",977,-23,0,2,0,"35HP"]
     ],
     "35hp": [
       ["as sam kralia","078d5e8ff7b1",1131,131,29,10,8,"35HP (No ALT)"],
@@ -33,9 +33,9 @@ var DUELS = {
       ["slaBa","7756fc084788",1039,39,12,7,4,"35HP"],
       ["Ku4e6ko teglo","047f335511ea",1036,36,7,3,3,"35HP (No ALT)"],
       ["7","59b2529c31a1",1027,27,4,2,3,"35HP"],
+      ["zamesu zaebisto","3432843fa01c",1021,21,2,0,2,"35HP"],
       ["Hardcore","072a01c1ec79",1013,13,2,1,2,"35HP"],
       ["Nechovek","46e1aa95f7c4",1011,11,6,6,2,"35HP"],
-      ["zamesu zaebisto","3432843fa01c",1011,11,1,0,1,"35HP"],
       ["hoppa lopa","5d7ed4c3b2fe",1011,11,1,0,1,"35HP"],
       ["mYs7ic","4c8680a1ed4e",1000,0,2,2,2,"35HP"],
       ["Knife Noob","185c762eec91",993,-7,8,9,4,"35HP (No ALT)"],
@@ -48,8 +48,8 @@ var DUELS = {
       ["[Dqsnoto] Mudo","37d9ca1695b4",977,-23,0,2,0,"35HP"],
       ["wersawd","58ed42746001",965,-35,0,4,0,"35HP"],
       ["Bavaradjiq","7054070edfe8",964,-36,0,3,0,"35HP"],
-      ["lightning","5a6fd6fd13de",961,-39,1,5,1,"35HP"],
       ["HeBeHa","3211dc1c5320",959,-41,1,7,1,"35HP"],
+      ["lightning","5a6fd6fd13de",951,-49,1,6,1,"35HP"],
       ["-_-VW-_-","14236fbde996",936,-64,5,15,2,"35HP"]
     ],
     "1hp": [
